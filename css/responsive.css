@@ -1,0 +1,182 @@
+/* ============================================================
+   SupportPro — Responsive Breakpoints (Tablet & Mobile)
+   ============================================================ */
+
+.mobile-only { display: none; }
+
+@media (max-width: 1200px) {
+  .kpi-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-2-1 {
+    grid-template-columns: 1fr;
+  }
+  .grid-1-1-1 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+  .auth-brand-panel {
+    padding: 32px 28px;
+  }
+  .auth-hero-title {
+    font-size: 1.75rem;
+  }
+  .auth-features {
+    display: none;
+  }
+  .auth-stats-strip {
+    margin-top: 24px;
+    gap: 20px;
+  }
+  .ticket-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .grid-1-1,
+  .grid-1-1-1 {
+    grid-template-columns: 1fr;
+  }
+  .kpi-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-100%);
+    width: var(--sidebar-width) !important;
+    box-shadow: var(--shadow-xl);
+  }
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+  .sidebar.collapsed .brand-text,
+  .sidebar.collapsed .nav-section-label,
+  .sidebar.collapsed .nav-label,
+  .sidebar.collapsed .nav-badge,
+  .sidebar.collapsed .sidebar-user-meta {
+    display: initial;
+  }
+  .sidebar.collapsed .nav-item {
+    justify-content: flex-start;
+    padding: 10px 12px;
+  }
+  .main-area,
+  .main-area.expanded {
+    margin-left: 0;
+  }
+  .mobile-only { display: inline-flex; }
+  .desktop-only { display: none; }
+
+  .chat-shell {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 580px;
+  }
+  .chat-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    max-height: 240px;
+  }
+  .chat-messages {
+    min-height: 300px;
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    padding: 0 14px;
+    gap: 8px;
+  }
+  .global-search {
+    max-width: none;
+  }
+  .global-search kbd {
+    display: none;
+  }
+  .profile-trigger-meta {
+    display: none;
+  }
+  .profile-trigger {
+    padding: 3px;
+  }
+  .topbar-new-btn-label {
+    display: none;
+  }
+  .main-content {
+    padding: 16px 14px 36px;
+  }
+  .page-title {
+    font-size: 1.32rem;
+  }
+  .kpi-grid,
+  .kpi-grid-3,
+  .kpi-grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .form-row,
+  .form-row-3 {
+    grid-template-columns: 1fr;
+  }
+  .toolbar {
+    padding: 12px 14px;
+  }
+  .toolbar .form-control,
+  .toolbar .search-field {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 140px;
+  }
+  .dropdown-menu {
+    position: fixed;
+    top: calc(var(--topbar-height) + 6px);
+    right: 12px;
+    left: 12px;
+    width: auto;
+  }
+  .dropdown-menu.profile-menu {
+    left: auto;
+    width: 220px;
+  }
+  .auth-card {
+    padding: 26px 22px;
+  }
+  .demo-role-grid {
+    grid-template-columns: 1fr;
+  }
+  .chat-msg {
+    max-width: 88%;
+  }
+  .modal-backdrop {
+    padding: 10px;
+  }
+  .modal-body,
+  .modal-header,
+  .modal-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media print {
+  .sidebar,
+  .topbar,
+  .no-print {
+    display: none !important;
+  }
+  .main-area {
+    margin-left: 0 !important;
+  }
+  .main-content {
+    padding: 0 !important;
+  }
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #CBD5E1 !important;
+  }
+}

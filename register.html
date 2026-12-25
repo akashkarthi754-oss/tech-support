@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — SupportPro Helpdesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <!-- Left Brand Showcase -->
+    <aside class="auth-brand-panel">
+      <div class="auth-brand-content">
+        <div class="auth-logo">
+          <div class="auth-logo-mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <span>SupportPro</span>
+        </div>
+
+        <h1 class="auth-hero-title" style="margin-top: 44px;">
+          Launch your demo helpdesk workspace in seconds.
+        </h1>
+        <p class="auth-hero-sub">
+          Register as an Administrator, Support Agent, or Customer to experience tailored navigation, permissions, and live ticket workflows.
+        </p>
+
+        <div class="auth-features">
+          <div class="auth-feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Admin: Full control over tickets, agents, customers &amp; reports</span>
+          </div>
+          <div class="auth-feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Agent: Resolve queues, reply in live chat &amp; manage KB articles</span>
+          </div>
+          <div class="auth-feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Customer: Submit requests, track SLAs &amp; rate support quality</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-stats-strip">
+        <div class="auth-stat">
+          <strong>3</strong>
+          <span>User Roles</span>
+        </div>
+        <div class="auth-stat">
+          <strong>10</strong>
+          <span>Integrated Modules</span>
+        </div>
+        <div class="auth-stat">
+          <strong>100%</strong>
+          <span>Client-Side Ready</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Registration Form -->
+    <main class="auth-form-panel">
+      <button class="btn-icon auth-theme-toggle" id="themeToggleBtn" title="Toggle Dark Mode" aria-label="Toggle theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <div class="auth-card">
+        <h2>Create your account</h2>
+        <p class="auth-sub">Start exploring SupportPro with your preferred role.</p>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="name">Full Name <span class="req">*</span></label>
+            <input type="text" id="name" class="form-control" placeholder="e.g., Jordan Taylor" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" class="form-control" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="role">Account Role <span class="req">*</span></label>
+              <select id="role" class="form-control">
+                <option value="Customer">Customer</option>
+                <option value="Agent">Support Agent</option>
+                <option value="Admin">Administrator</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" id="companyWrap">
+            <label class="form-label" for="company">Company / Organization</label>
+            <input type="text" id="company" class="form-control" placeholder="Optional — e.g., Acme Corp" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="password">Password <span class="req">*</span></label>
+              <div class="input-icon-wrap">
+                <input type="password" id="password" class="form-control" style="padding-left:13px; padding-right:36px;" placeholder="Min. 6 chars" required />
+                <button type="button" class="input-action" id="togglePwdBtn" title="Show/hide password">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="confirmPassword">Confirm <span class="req">*</span></label>
+              <input type="password" id="confirmPassword" class="form-control" placeholder="Repeat password" required />
+            </div>
+          </div>
+
+          <div id="regError" class="form-error" style="margin-bottom: 12px;"></div>
+
+          <button type="submit" class="btn btn-primary btn-lg w-full">
+            Create Account &amp; Continue
+          </button>
+        </form>
+
+        <p class="text-sm text-muted" style="text-align:center; margin-top: 18px;">
+          Already have an account? <a href="login.html" class="font-semibold">Sign in</a>
+        </p>
+
+        <div class="demo-disclaimer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <span>Demonstration only — credentials are stored locally in your browser.</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    const themeBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+    function syncThemeIcon() {
+      const dark = window.Auth.getTheme() === 'dark';
+      themeIcon.innerHTML = dark
+        ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+    }
+    syncThemeIcon();
+    themeBtn.addEventListener('click', () => {
+      window.Auth.toggleTheme();
+      syncThemeIcon();
+    });
+
+    const pwd = document.getElementById('password');
+    document.getElementById('togglePwdBtn').addEventListener('click', () => {
+      pwd.type = pwd.type === 'password' ? 'text' : 'password';
+    });
+
+    document.getElementById('registerForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const err = document.getElementById('regError');
+      err.textContent = '';
+
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const role = document.getElementById('role').value;
+      const company = document.getElementById('company').value;
+      const password = pwd.value;
+      const confirm = document.getElementById('confirmPassword').value;
+
+      if (password !== confirm) {
+        err.textContent = 'Passwords do not match.';
+        return;
+      }
+
+      const res = window.Auth.register({ name, email, password, role, company });
+      if (!res.ok) {
+        err.textContent = res.error;
+        return;
+      }
+      window.location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>
